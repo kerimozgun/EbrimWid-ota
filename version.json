@@ -1,7 +1,7 @@
 {
-  "versionCode": 179,
-  "versionName": "1.0.79",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.79/EbrimWid.apk",
-  "releaseNotes": "fix(dashboard): use cleanPhoneStatusForWidget for partner phone status label",
-  "publishedAt": "2026-11-28T20:48:17Z"
+  "versionCode": 180,
+  "versionName": "1.0.80",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.80/EbrimWid.apk",
+  "releaseNotes": "fix(widget): render both title and content Google Fonts 1:1 on Home Screen widget",
+  "publishedAt": "2026-11-28T21:57:19Z"
 }
