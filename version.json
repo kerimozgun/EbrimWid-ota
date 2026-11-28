@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "1.0.74",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.74/EbrimWid.apk",
-  "releaseNotes": "Polish Stories glass frame, smooth widget transitions, and 12 atmospheric weather scenes (v1.0.74)",
-  "publishedAt": "2026-11-28T15:52:35Z"
+  "versionCode": 176,
+  "versionName": "1.0.76",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.76/EbrimWid.apk",
+  "releaseNotes": "fix(alarm): parse full date before HH.mm time and align OTA pre-release test assertion",
+  "publishedAt": "2026-11-28T19:38:13Z"
 }
