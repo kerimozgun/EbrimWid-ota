@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "1.0.84",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.84/EbrimWid.apk",
-  "releaseNotes": "fix(widget): enforce <=13 RemoteViews bitmap budget and bitmap-free partial updates for Huawei EMUI/HarmonyOS",
-  "publishedAt": "2026-11-29T20:06:16Z"
+  "versionCode": 185,
+  "versionName": "1.0.85",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.85/EbrimWid.apk",
+  "releaseNotes": "fix(widget): stop background sync from overwriting personal widgetTheme with room.sharedTheme",
+  "publishedAt": "2026-11-29T20:21:24Z"
 }
