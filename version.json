@@ -1,7 +1,7 @@
 {
-  "versionCode": 185,
-  "versionName": "1.0.85",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.85/EbrimWid.apk",
-  "releaseNotes": "fix(widget): stop background sync from overwriting personal widgetTheme with room.sharedTheme",
-  "publishedAt": "2026-11-29T20:21:24Z"
+  "versionCode": 188,
+  "versionName": "1.0.88",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.88/EbrimWid.apk",
+  "releaseNotes": "Doğal Türkçe canlı durum etiketleri, Samsung/Huawei sistem filtresi ve 1sn altı Cloud Firestore canlı dinleyici",
+  "publishedAt": "2026-11-29T21:26:44Z"
 }
