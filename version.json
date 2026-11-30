@@ -1,7 +1,8 @@
 {
-  "versionCode": 188,
-  "versionName": "1.0.88",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.88/EbrimWid.apk",
-  "releaseNotes": "Doğal Türkçe canlı durum etiketleri, Samsung/Huawei sistem filtresi ve 1sn altı Cloud Firestore canlı dinleyici",
-  "publishedAt": "2026-11-29T21:26:44Z"
+  "versionCode": 193,
+  "versionName": "1.0.93",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.93/EbrimWid.apk",
+  "sha256": "429d0828a62af5619d16050075dde892c21f02502e50f487d593acf8153fdc46",
+  "releaseNotes": "EbrimWid Atelier tasarımı + kapsamlı güvenlik, kararlılık, takvim, medya ve Huawei iyileştirmeleri",
+  "publishedAt": "2026-11-30T19:28:58Z"
 }
