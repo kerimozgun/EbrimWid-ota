@@ -1,8 +1,8 @@
 {
-  "versionCode": 193,
-  "versionName": "1.0.93",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.93/EbrimWid.apk",
-  "sha256": "429d0828a62af5619d16050075dde892c21f02502e50f487d593acf8153fdc46",
-  "releaseNotes": "EbrimWid Atelier tasarımı + kapsamlı güvenlik, kararlılık, takvim, medya ve Huawei iyileştirmeleri",
-  "publishedAt": "2026-11-30T19:28:58Z"
+  "versionCode": 196,
+  "versionName": "1.0.96",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.96/EbrimWid.apk",
+  "sha256": "c932b3c4745b2ae0bec705c2e6eca3e0b48e1d53ec013f245929b225ea0a26c5",
+  "releaseNotes": "12 hava olayı Sky Portal kartı + uçtan uca AES-256-GCM gizlilik ve Supabase Storage desteği",
+  "publishedAt": "2026-11-30T21:31:48Z"
 }
