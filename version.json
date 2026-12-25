@@ -1,8 +1,8 @@
 {
-  "versionCode": 201,
-  "versionName": "1.0.101",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.101/EbrimWid.apk",
-  "sha256": "5af52546bde7ee567d94464714e73d36d68a96762b430764c6eede46fef1caa2",
-  "releaseNotes": "Paylaşılan müzik yükleme ve oynatma kesin düzeltmesi: 3 yedekli E2EE bulut akışı, atomik önbellek ve Huawei format uyumu",
-  "publishedAt": "2026-12-04T07:17:22Z"
+  "versionCode": 203,
+  "versionName": "1.0.103",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.103/EbrimWid.apk",
+  "sha256": "0075a53d20c47f2a74b8056318d5837e423dee63e120152fa858f671bc185f97",
+  "releaseNotes": "Canlılık güvenilirliği, dürüst tazelik rozetleri, olay tabanlı ön plan takipçisi ve Enterprise kota koruması",
+  "publishedAt": "2026-12-25T19:13:55Z"
 }
