@@ -1,8 +1,8 @@
 {
-  "versionCode": 203,
-  "versionName": "1.0.103",
-  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.103/EbrimWid.apk",
-  "sha256": "0075a53d20c47f2a74b8056318d5837e423dee63e120152fa858f671bc185f97",
-  "releaseNotes": "Canlılık güvenilirliği, dürüst tazelik rozetleri, olay tabanlı ön plan takipçisi ve Enterprise kota koruması",
-  "publishedAt": "2026-12-25T19:13:55Z"
+  "versionCode": 205,
+  "versionName": "1.0.105",
+  "apkUrl": "https://github.com/kerimozgun/EbrimWid-ota/releases/download/v1.0.105/EbrimWid.apk",
+  "sha256": "e03baf54f30e46ee0a79520171898fbfb110e1f3dbb5505bbf8b39a876e472b5",
+  "releaseNotes": "İnce canlılık rozeti, hayalet etkinlik temizliği, 2 satırlı sayaç başlığı ve güvenilir ses kaydı/hikaye HD akışı",
+  "publishedAt": "2026-12-26T13:02:39Z"
 }
